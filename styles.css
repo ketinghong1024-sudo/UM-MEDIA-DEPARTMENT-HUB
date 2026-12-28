@@ -9,7 +9,7 @@ body{background:#f8f3e4;color:#171714}
 .intro-section,.team-section,.objectives-section{background-color:#f4f0dc;background-image:radial-gradient(ellipse at 92% 8%,rgba(198,139,76,.13),transparent 34%),radial-gradient(ellipse at 5% 90%,rgba(198,139,76,.08),transparent 30%)}
 .problem-section,.closing-section{background-color:#e9e0c8;background-image:radial-gradient(ellipse at 90% 10%,rgba(198,139,76,.18),transparent 34%),radial-gradient(ellipse at 5% 95%,rgba(23,23,20,.06),transparent 28%)}
 .background-section,.solution-section,.collaboration-section,.journey-section{background-color:#171714;background-image:radial-gradient(ellipse at 88% 10%,rgba(198,139,76,.18),transparent 32%),radial-gradient(ellipse at 8% 88%,rgba(198,139,76,.10),transparent 30%)}
-.collaboration-section{background-image:linear-gradient(rgba(18,17,15,.88),rgba(18,17,15,.94)),url('assets/evidence/collaboration-bokeh.jpg');background-size:cover;background-position:center}
+.collaboration-section{background-image:linear-gradient(rgba(18,17,15,.88),rgba(18,17,15,.94)),url('assets/collaboration-table.jpg');background-size:cover;background-position:center}
 .evidence-section{background-color:#f4f0dc;background-image:radial-gradient(ellipse at 90% 8%,rgba(198,139,76,.16),transparent 35%),radial-gradient(ellipse at 4% 90%,rgba(23,23,20,.06),transparent 25%)}
 .journey-original{margin-top:58px;border:1px solid rgba(227,179,109,.35);padding:12px;background:rgba(255,255,255,.035)}
 .journey-original img{display:block;width:100%;height:auto;max-height:680px;object-fit:contain;background:#171714}
