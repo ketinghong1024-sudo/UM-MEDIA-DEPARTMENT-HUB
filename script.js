@@ -2,7 +2,7 @@ const members = [
  ['Sri Abhirami A/P Yuvarajah','26006026'],['DU YANNING','25007684'],['Liu Zirui','25007620'],['Abhikhya Varshne A/P Sangkaran','23056989'],['Eshaa Jasmin','26076098'],['Dinesh A/L Nagarajan','26003877'],['Jia Yihan','25007713'],['Hyda Ridznida Binti Mohammed Ridzal','26056312'],['ALIF MUHAIMIN BIN MOHD SHAILANNIE','26004772'],['Hong Ke Ting','25007627'],['Miao Xinyu','24218381'],['Pei Yiran','25007685'],['ChengSixuan','25007641'],['YangTaoming','25008040']
 ];
 const portraitGrid=document.getElementById('portraitGrid');
-members.forEach((m,i)=>{const card=document.createElement('div');card.className='portrait-card reveal';card.innerHTML=`<img src="assets/portraits/portrait-${String(i+1).padStart(2,'0')}.jpg" alt="Group portrait ${i+1}" loading="lazy"><span>GROUP MEMBER ${String(i+1).padStart(2,'0')}</span>`;portraitGrid.appendChild(card)});
+members.forEach((m,i)=>{const card=document.createElement('div');card.className='portrait-card reveal';card.innerHTML=`<img src="assets/member${i+1}.png" alt="Group portrait ${i+1}" loading="lazy"><span>GROUP MEMBER ${String(i+1).padStart(2,'0')}</span>`;portraitGrid.appendChild(card)});
 const rosterGrid=document.getElementById('rosterGrid');
 members.forEach((m,i)=>{const row=document.createElement('div');row.className='roster-item';row.innerHTML=`<span>${String(i+1).padStart(2,'0')}. ${m[0]}</span><span>${m[1]}</span>`;rosterGrid.appendChild(row)});
 const menuToggle=document.getElementById('menuToggle'),mainNav=document.getElementById('mainNav');
