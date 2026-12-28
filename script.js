@@ -1,5 +1,18 @@
 const members = [
- ['Sri Abhirami A/P Yuvarajah','26006026'],['DU YANNING','25007684'],['Liu Zirui','25007620'],['Abhikhya Varshne A/P Sangkaran','23056989'],['Eshaa Jasmin','26076098'],['Dinesh A/L Nagarajan','26003877'],['Jia Yihan','25007713'],['Hyda Ridznida Binti Mohammed Ridzal','26056312'],['ALIF MUHAIMIN BIN MOHD SHAILANNIE','26004772'],['Hong Ke Ting','25007627'],['Miao Xinyu','24218381'],['Pei Yiran','25007685'],['ChengSixuan','25007641'],['YangTaoming','25008040']
+ ['Abhikhya Varshne A/P Sangkaran','23056989'],
+ ['Liu Zirui','25007620'],
+ ['Jia Yihan','25007713'],
+ ['Pei Yiran','25007685'],
+ ['Dinesh A/L Nagarajan','26003877'],
+ ['Miao Xinyu','24218381'],
+ ['Eshaa Jasmin','26076098'],
+ ['Hyda Ridznida Binti Mohammed Ridzal','26056312'],
+ ['YangTaoming','25008040'],
+ ['ALIF MUHAIMIN BIN MOHD SHAILANNIE','26004772'],
+ ['DU YANNING','25007684'],
+ ['Sri Abhirami A/P Yuvarajah','26006026'],
+ ['ChengSixuan','25007641'],
+ ['Hong Ke Ting','25007627']
 ];
 const portraitGrid=document.getElementById('portraitGrid');
 members.forEach((m,i)=>{const card=document.createElement('div');card.className='portrait-card reveal';card.innerHTML=`<img src="assets/member${i+1}.png" alt="Group portrait ${i+1}" loading="lazy"><span>GROUP MEMBER ${String(i+1).padStart(2,'0')}</span>`;portraitGrid.appendChild(card)});
