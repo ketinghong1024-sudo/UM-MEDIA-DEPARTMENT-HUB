@@ -69,3 +69,9 @@ body{background:#f8f3e4;color:#171714}
  .collab-thumbnails{grid-template-columns:repeat(2,minmax(0,1fr))}
  .collab-thumbnails .collab-image-button{height:210px}
 }
+
+/* Uniform, compact ID-photo frames for the team gallery. */
+.portrait-grid{justify-items:center;align-items:start}
+.portrait-card{box-sizing:border-box;width:100%;max-width:126px;min-width:0}
+.portrait-card img{width:100%;height:auto;aspect-ratio:3 / 4;object-fit:contain;object-position:center center}
+@media(max-width:600px){.portrait-card{max-width:138px}}
